@@ -1,0 +1,11 @@
+{
+  "note": "clips/ and bgm.mp3 are not committed. Stock B-roll from free-license sites, e.g.:",
+  "stock_examples": [
+    "https://videos.pexels.com/video-files/946146/946146-hd_1920_1080_30fps.mp4",
+    "https://videos.pexels.com/video-files/9709108/9709108-uhd_3840_2160_24fps.mp4",
+    "https://videos.pexels.com/video-files/1536321/1536321-hd_1920_1080_30fps.mp4",
+    "https://videos.pexels.com/video-files/6120111/6120111-hd_1920_1080_30fps.mp4",
+    "https://videos.pexels.com/video-files/3926340/3926340-hd_1920_1080_24fps.mp4"
+  ],
+  "gameplay_window": "game-trailer capture used for the S2/S5 scenes"
+}
