@@ -1,0 +1,70 @@
+{
+  "gap": 0.5,
+  "xfade": 0.3,
+  "counter_target": 5200,
+  "hud_title": "LVL 7 ▸ FACELESS CHANNEL TYCOON",
+  "transitions": ["circleopen", "fadewhite", "wipetr", "hlslice", "smoothleft", "radial", "circleclose"],
+  "scenes": [
+    {
+      "vo": "S0", "clip": "navy", "fx": "eq=brightness=0.02:saturation=1.1",
+      "texts": [
+        {"t": "★  REAL REVIEWS. REAL RESULTS.  ★", "ts": 0.2, "size": 52, "col": "$green", "y": 0.16},
+        {"t": "★★★★★  \"Hooks that actually hook. 4X watch time in 30 days.\"  — @QuietCashYT", "ts": 1.2, "size": 38, "col": "white", "y": 0.36, "hold": 2.9},
+        {"t": "★★★★★  \"Best money spent on my channel. Period.\"  — @DocuDan", "ts": 2.2, "size": 38, "col": "white", "y": 0.50, "hold": 2.4},
+        {"t": "★★★★★  \"Video batches like clockwork. Shorts too.\"  — @SleepyChannel", "ts": 3.2, "size": 38, "col": "white", "y": 0.64, "hold": 1.7}
+      ]
+    },
+    {
+      "vo": "S0B", "clip": "tl2", "fx": "eq=brightness=0.2:gamma=1.35:saturation=1.2",
+      "texts": [
+        {"t": "REAL TIMELINE.  REAL EDITOR.", "ts": 0.3, "size": 60, "col": "white", "y": 0.40},
+        {"t": "No resold stock. No gimmicks.", "ts": 2.6, "size": 44, "col": "$green", "y": 0.58}
+      ]
+    },
+    {
+      "vo": "S1", "clip": "bills", "fx": "eq=brightness=0.03:saturation=1.2",
+      "texts": [
+        {"t": "Make money while you sleep", "ts": 0.3, "size": 72, "col": "white", "y": 0.38},
+        {"t": "No camera.  No face.  No problem.", "ts": 2.0, "size": 48, "col": "$green", "y": 0.54}
+      ]
+    },
+    {
+      "vo": "S2", "clip": "gta6_launch", "preset": "gameplay", "fx": "eq=saturation=1.55:contrast=1.22:brightness=0.03:gamma=1.06", "start": 4.0,
+      "texts": [
+        {"t": "Faceless channels are BOOMING on YouTube", "ts": 0.5, "size": 64, "col": "white", "y": 0.40},
+        {"t": "You sleep.  The channel earns.", "ts": 4.5, "size": 48, "col": "$green", "y": 0.56}
+      ]
+    },
+    {
+      "vo": "S3", "clip": "tl2", "fx": "eq=brightness=0.15:gamma=1.3:saturation=1.15",
+      "texts": [
+        {"t": "✔  Hook-first scripts", "ts": 1.0, "size": 64, "col": "white", "y": 0.42, "hold": 3.2},
+        {"t": "✔  Clean, natural voiceovers", "ts": 4.5, "size": 64, "col": "white", "y": 0.42, "hold": 3.2},
+        {"t": "✔  Full-HD edits, captions, music & SFX", "ts": 8.0, "size": 58, "col": "$green", "y": 0.42}
+      ]
+    },
+    {
+      "vo": "S4", "clip": "graph", "fx": "eq=brightness=0.04:saturation=1.2",
+      "texts": [
+        {"t": "+100 XP  Click-worthy thumbnails included", "ts": 0.5, "size": 58, "col": "white", "y": 0.40},
+        {"t": "+1,000 reach  SEO titles, tags & descriptions", "ts": 3.2, "size": 48, "col": "$green", "y": 0.56}
+      ]
+    },
+    {
+      "vo": "S5", "clip": "gta6_launch", "preset": "gameplay", "freq": 0.7, "speed": 1.12, "fx": "eq=saturation=1.45:contrast=1.18:brightness=0.03:gamma=1.05", "start": 26.0,
+      "texts": [
+        {"t": "PICK YOUR TRACK", "ts": 0.5, "size": 62, "col": "white", "y": 0.36},
+        {"t": "3-min starter  ▸  8-min documentary", "ts": 2.2, "size": 48, "col": "$green", "y": 0.52},
+        {"t": "Monthly batches + Shorts included", "ts": 4.6, "size": 44, "col": "white", "y": 0.64}
+      ]
+    },
+    {
+      "vo": "S6", "clip": "bills", "fx": "eq=brightness=-0.05:saturation=1.05,drawbox=x=0:y=0:w=1920:h=1080:color=black@0.45:t=fill,fade=t=in:st=0:d=0.25:color=white",
+      "texts": [
+        {"t": "Message me your niche TODAY", "ts": 0.3, "size": 68, "col": "white", "y": 0.30},
+        {"t": "Free sample ideas within 24 hours", "ts": 2.4, "size": 44, "col": "white", "y": 0.66},
+        {"t": "ORDER NOW", "ts": 4.2, "size": 96, "col": "$green", "y": 0.47}
+      ]
+    }
+  ]
+}

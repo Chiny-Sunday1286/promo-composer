@@ -3,6 +3,8 @@
 Turn a text script into a narrated 1080p promo video — one ffmpeg `filter_complex`
 graph, rendered in a single pass, no NLE and no keyframes.
 
+[![CI](https://github.com/Chiny-Sunday1286/promo-composer/actions/workflows/ci.yml/badge.svg)](https://github.com/Chiny-Sunday1286/promo-composer/actions/workflows/ci.yml)
+
 [▶ demo.mp4](demo.mp4) — finished 1080p render of exactly this script
 
 ## How it works
@@ -30,7 +32,7 @@ graph, rendered in a single pass, no NLE and no keyframes.
 
 ```
 pip install edge-tts          # plus ffmpeg 7+ on PATH
-# drop clips as clips/<name>.mp4 (names referenced in composer.py's scene table)
+# drop clips as clips/<name>.mp4 (names referenced in scenes.json)
 # drop a music bed as bgm.mp3
 ./vo_gen.py                   # -> vo/<scene>.mp3
 ./composer.py                 # -> promo_final.mp4 + cmd.sh  (~2 min audio, ~15 min video @ preset medium)
@@ -38,6 +40,9 @@ pip install edge-tts          # plus ffmpeg 7+ on PATH
 
 Working dir is the repo dir (or set `PROMO_DIR=...`); font overridable with
 `FONT=`, voice/rate/pitch with `VO_VOICE` / `VO_RATE` / `VO_PITCH`.
+
+The cut itself lives in `scenes.json` — clips, grades, animated texts, transitions,
+HUD title. Edit that and re-run to re-cut; no Python knowledge required.
 
 ## Assets
 

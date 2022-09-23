@@ -6,3 +6,6 @@ promo_final.mp4
 cmd.sh
 *.log
 strip*.jpg
+__pycache__/
+clips
+vo
